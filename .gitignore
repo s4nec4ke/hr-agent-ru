@@ -1,0 +1,19 @@
+# ---------- Секреты и runtime-состояние (НИКОГДА не коммитить) ----------
+engine/config/.env
+engine/data/
+*.session
+*.session-journal
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---------- OS / редакторы ----------
+.DS_Store
+Thumbs.db
+.idea/
+*.swp

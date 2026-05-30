@@ -1,0 +1,47 @@
+[
+  {
+    "channel": "@web3jobs_ru",
+    "msg_id": 4521,
+    "url": "https://t.me/web3jobs_ru/4521",
+    "fetched_utc": "2026-05-30T08:00:00Z",
+    "status": "accepted",
+    "id": 1,
+    "reason": null
+  },
+  {
+    "channel": "CryptoJobsList",
+    "msg_id": 88123,
+    "url": "https://cryptojobslist.com/jobs/product-manager-novaexchange",
+    "fetched_utc": "2026-05-30T08:00:01Z",
+    "status": "accepted",
+    "id": 2,
+    "reason": null
+  },
+  {
+    "channel": "@defi_hiring",
+    "msg_id": 1832,
+    "url": "https://t.me/defi_hiring/1832",
+    "fetched_utc": "2026-05-30T08:00:02Z",
+    "status": "accepted",
+    "id": 3,
+    "reason": null
+  },
+  {
+    "channel": "@product_jobs_ru",
+    "msg_id": 9981,
+    "url": "https://t.me/product_jobs_ru/9981",
+    "fetched_utc": "2026-05-30T08:00:03Z",
+    "status": "accepted",
+    "id": 4,
+    "reason": null
+  },
+  {
+    "channel": "@it_vacancies",
+    "msg_id": 7700,
+    "url": "https://t.me/it_vacancies/7700",
+    "fetched_utc": "2026-05-30T08:00:04Z",
+    "status": "rejected",
+    "id": null,
+    "reason": "score < 75%"
+  }
+]

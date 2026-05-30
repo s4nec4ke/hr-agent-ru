@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem *)",
+      "mcp__claude_ai_Notion__notion-fetch"
+    ]
+  }
+}
