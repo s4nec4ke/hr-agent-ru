@@ -24,7 +24,12 @@
 hr-agent/
 ├── profile/
 │   ├── candidate_context.example.md  # шаблон профиля (в git) — копируется в candidate_context.md при онбординге
-│   └── candidate_context.md   # профиль пользователя — главный источник для оценки вакансий (runtime, не в git)
+│   ├── candidate_context.md   # профиль пользователя — главный источник для оценки вакансий (runtime, не в git)
+│   ├── cv_product_web3.md      # резюме под product-роли в web3 (используется /cv-match)
+│   ├── cv_bizdev_web3.md       # резюме под bizdev / partnerships-роли в web3
+│   ├── cv_product_en.md        # резюме на английском под product-роли
+│   ├── cv_links.example.md     # шаблон маппинга «файл резюме → публичная ссылка» (в git)
+│   └── cv_links.md             # маппинг резюме на публичные ссылки — заполняется пользователем (runtime, не в git)
 ├── vacancies/                 # всё что связано с вакансиями
 │   ├── parsing result/        # buffer + аудит-лог парсера: {date}_{channel}_{msg_id}.txt (incoming, удаляются ИИ) + {date}.json (статусы accepted/rejected, остаются)
 │   ├── items/                 # папка на каждую вакансию — все длинные тексты живут здесь
@@ -80,14 +85,20 @@ hr-agent/
 ├── .claude/
 │   ├── agents/
 │   │   └── hr-daily.md        # агент @hr-daily — оркестратор: /hr-collect → /cv-match → /vacancy-card за один прогон
-│   └── commands/
-│       ├── hr-collect.md      # скилл /hr-collect — парсеры Telegram + RSS + оценка вакансий
-│       ├── add-vacancy.md     # скилл /add-vacancy — ручное добавление одной вакансии (LinkedIn, форумы, личка)
-│       ├── cv-match.md        # скилл /cv-match — подбор резюме под вакансию
-│       ├── vacancy-card.md    # скилл /vacancy-card — карточки + сообщения HR
-│       ├── feedback-update.md # скилл /feedback-update — парсинг ответов HR + апдейт статусов + correspondence.md (умеет auto-unarchive)
-│       ├── interview-prep.md  # скилл /interview-prep — подготовка к интервью (brief + script + transcript)
-│       └── archive-vacancies.md # скилл /archive-vacancies — архив старше 30 дней (кроме «назначено интервью»)
+│   ├── commands/
+│   │   ├── hr-collect.md      # скилл /hr-collect — парсеры Telegram + RSS + оценка вакансий
+│   │   ├── add-vacancy.md     # скилл /add-vacancy — ручное добавление одной вакансии (LinkedIn, форумы, личка)
+│   │   ├── cv-match.md        # скилл /cv-match — подбор резюме под вакансию
+│   │   ├── vacancy-card.md    # скилл /vacancy-card — карточки + сообщения HR
+│   │   ├── feedback-update.md # скилл /feedback-update — парсинг ответов HR + апдейт статусов + correspondence.md (умеет auto-unarchive)
+│   │   ├── interview-prep.md  # скилл /interview-prep — подготовка к интервью (brief + script + transcript)
+│   │   └── archive-vacancies.md # скилл /archive-vacancies — архив старше 30 дней (кроме «назначено интервью»)
+│   ├── settings.json          # общие разрешения Claude Code (в git)
+│   └── settings.local.json    # локальные разрешения Claude Code (в git)
+├── .gitignore                 # исключает секреты (.env, *.session, engine/data/) и мусор (__pycache__ и т.п.)
+├── README.md                  # описание проекта для GitHub
+├── LICENSE
+├── pipeline.png               # схема пайплайна (используется в README)
 └── CLAUDE.md
 ```
 
